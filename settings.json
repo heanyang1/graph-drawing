@@ -1,0 +1,8 @@
+{
+  "ui_font_size": 20,
+  "node_label_font_size": 25,
+  "node_radius": 5.0,
+  "edge_thickness": 2.0,
+  "is_dark_mode": false,
+  "is_show_number": false
+}
