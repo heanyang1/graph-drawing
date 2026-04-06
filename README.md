@@ -2,6 +2,8 @@
 
 An interactive 2D graph drawing tool built with Rust and raylib. Create nodes, edges, and labels; customize colors and sizes; and save/load your graphs.
 
+See [this blog post](https://heanyang1.github.io/myblog/2026/04/06/solving-lights-out-puzzles.html) for explanation.
+
 ## Building and Running
 
 ### Prerequisites
